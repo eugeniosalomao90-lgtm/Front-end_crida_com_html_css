@@ -1,0 +1,43 @@
+*{
+  margin:0;
+  padding:0;
+  transform-box:border-box;
+}
+
+.top{
+  background:white ;
+  padding: 20px 4%;
+}
+
+.logo img{
+  max-width: 159px;
+}
+
+.logo{
+  
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+  
+}
+
+.redes button{
+  width: 50px;
+  height: 50px;
+  font-size: 20px;
+  border-radius: 50px;
+  border:1px solid black;
+  cursor:point;
+}
+
+body{
+  background: darkslateblue;
+  background-size: cover;
+  background-repeat: no-repeate;
+  background-position: center;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  
+}
